@@ -1,0 +1,4 @@
+portfolios/
+tax_rates.json
+*.csv
+__pycache__/
